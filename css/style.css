@@ -1,0 +1,29 @@
+
+        .section {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-bg {
+            background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .faq-answer.active {
+            max-height: 200px;
+            background-color: rgb(249, 250, 251);
+            padding: 10px;
+        }
+        .brand-logo:nth-child(1) { animation-delay: 0.1s; }
+        .brand-logo:nth-child(2) { animation-delay: 0.2s; }
+        .brand-logo:nth-child(3) { animation-delay: 0.3s; }
+        .brand-logo:nth-child(4) { animation-delay: 0.4s; }
+        .brand-logo:nth-child(5) { animation-delay: 0.5s; }
+        .brand-logo:nth-child(6) { animation-delay: 0.6s; }
